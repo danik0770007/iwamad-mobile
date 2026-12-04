@@ -1,5 +1,8 @@
 {
   "expo": {
+    "experiments": {
+      "baseUrl": "/iwamad-mobile"
+    },
     "name": "iwamad-mobile1",
     "slug": "iwamad-mobile1",
     "version": "1.0.0",
@@ -20,6 +23,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
